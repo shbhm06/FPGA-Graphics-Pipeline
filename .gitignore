@@ -1,0 +1,7 @@
+sim/build/
+sim/out/
+*.jou
+*.log
+*.pb
+*.wdb
+__pycache__/
